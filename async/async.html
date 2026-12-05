@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="/async/async.css">
+</head>
+<body>
+  <div id="message"></div>
+  <span class="loading_span">Данные загружаются...</span>
+  <div class="button">
+    <button id="get-all-card" class="card__control_button">Получить всех пользователей</button>
+    <button id="delete-all-card" class="card__control_button">Удалить всех пользователей</button>
+  </div>
+  <template id="userTemplate">
+  <div class="user-card">
+    <h3 class="user__name"></h3>
+    <p class="user__email"></p>
+    <p class="user__age"></p>
+    <span class="user__admin-badge"></span>
+    <button id="delete-card" class="card_button">Удалить пользователя</button>
+  </div>
+</template>
+<div id="userList"></div>
+  <script src="async.js"></script>
+</body>
+</html>

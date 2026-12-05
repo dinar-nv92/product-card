@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Тимур",
+      "surname": "Закиров",
+      "email": "timur.zakirov@example.com",
+      "age": 33,
+      "isAdmin": true
+    },
+    {
+      "id": 2,
+      "name": "Айдар",
+      "surname": "Валиев",
+      "email": "aidar.valiev@example.com",
+      "age": 29,
+      "isAdmin": false
+    },
+    {
+      "id": 3,
+      "name": "Ерлан",
+      "surname": "Касымов",
+      "email": "erlan.kasymov@example.com",
+      "age": 37,
+      "isAdmin": false
+    },
+    {
+      "id": 4,
+      "name": "Руслан",
+      "surname": "Мухаметов",
+      "email": "ruslan.mukhametov@example.com",
+      "age": 30,
+      "isAdmin": true
+    },
+    {
+      "id": 5,
+      "name": "Олег",
+      "surname": "Петров",
+      "email": "oleg.petrov@example.com",
+      "age": 31,
+      "isAdmin": false
+    },
+    {
+      "id": 6,
+      "name": "Иван",
+      "surname": "Семёнов",
+      "email": "ivan.semenov@example.com",
+      "age": 32,
+      "isAdmin": true
+    }
+  ]
+}
